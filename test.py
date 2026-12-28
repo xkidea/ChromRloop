@@ -20,7 +20,7 @@ import glob
 CELLLINE = 'K562'
 RESOLUTION  = '25K'
 
-HiC_THRESHOLD = 1  # Number of edges / graph density
+HiC_THRESHOLD = 2
 
 HIDDEN_DIM = 64
 EMBEDDING_DIM = 12

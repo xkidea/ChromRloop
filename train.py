@@ -17,14 +17,14 @@ from tqdm import tqdm
 import glob
 
 # Hyperparameters
-CELLLINE = 'MOLM13'
+CELLLINE = 'K562'
 RESOLUTION  = '25K'
 GCL_LR = 0.01
 GCL_EPOCHS = 10  # Set to 0 to load the saved model directly
 PRE_LR = 0.01
 PRE_EPOCHS = 150
 
-HiC_THRESHOLD = 2  # Number of edges / graph density
+HiC_THRESHOLD = 2
 GAUSSIAN_SIGMA = 0.1
 DROP_RATIO = 0.8
 
